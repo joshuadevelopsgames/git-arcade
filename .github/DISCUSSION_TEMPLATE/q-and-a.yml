@@ -1,0 +1,9 @@
+title: "[Q] "
+labels: ["question"]
+body:
+  - type: textarea
+    attributes:
+      label: What are you trying to do?
+  - type: textarea
+    attributes:
+      label: What you've tried

@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "rebase-onto",
+    "title": "Move a branch onto a new base",
+    "body": "When a branch was forked from the wrong place, --onto lets you transplant just the new commits onto the right base.",
+    "command": "git rebase --onto main feature-old feature-new"
+  },
+  {
+    "slug": "bisect",
+    "title": "Find the commit that broke things in O(log n)",
+    "body": "Mark a known-good and known-bad commit; git checks out midpoints and you label each. It nails the offender fast.",
+    "command": "git bisect start && git bisect bad && git bisect good v1.2.0"
+  },
+  {
+    "slug": "worktree",
+    "title": "Two branches checked out at once",
+    "body": "Worktrees give you a second working directory tied to the same repo - switch contexts without stashing.",
+    "command": "git worktree add ../proj-hotfix hotfix-branch"
+  }
+]

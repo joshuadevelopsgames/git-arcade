@@ -1,0 +1,13 @@
+name: ✨ New trick
+description: Suggest a Git trick to add.
+labels: ["enhancement", "good first issue"]
+body:
+  - type: input
+    attributes:
+      label: Trick title
+  - type: textarea
+    attributes:
+      label: The command
+  - type: textarea
+    attributes:
+      label: When you'd use it

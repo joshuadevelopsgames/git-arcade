@@ -1,0 +1,13 @@
+name: 🐛 Bug report
+description: Something is broken.
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+  - type: textarea
+    attributes:
+      label: What you expected
+  - type: input
+    attributes:
+      label: arcade --version
